@@ -1,5 +1,5 @@
 # ------------------------------
-# AzureŠÂ‹«ŠÖ˜A
+# Azureç’°å¢ƒé–¢é€£
 # ------------------------------
 variable "subscription_id" {
   description = "Azure Subscription ID"
@@ -7,57 +7,57 @@ variable "subscription_id" {
 }
 
 variable "location" {
-  description = "AzureƒŠ[ƒWƒ‡ƒ“ (–³—¿˜g: eastus, japaneast “™)"
+  description = "Azureãƒªãƒ¼ã‚¸ãƒ§ãƒ³ (ç„¡æ–™æ : eastus, japaneast ç­‰)"
   default     = "japaneast"
 }
 
 variable "resource_group" {
-  description = "ƒŠƒ\[ƒXƒOƒ‹[ƒv–¼"
+  description = "ãƒªã‚½ãƒ¼ã‚¹ã‚°ãƒ«ãƒ¼ãƒ—å"
   default     = "iwai-terraform-test"
 }
 
 # ------------------------------
-# VMİ’è
+# VMè¨­å®š
 # ------------------------------
 variable "vm_name" {
-  description = "‰¼‘zƒ}ƒVƒ“–¼"
+  description = "ä»®æƒ³ãƒã‚·ãƒ³å"
   default     = "testvm"
 }
 
 variable "vm_size" {
-  description = "VMƒTƒCƒY (–³—¿˜g: Standard_B1s)"
+  description = "VMã‚µã‚¤ã‚º (ç„¡æ–™æ : Standard_B1s)"
   default     = "Standard_B1s"
 }
 
 variable "admin_username" {
-  description = "VMŠÇ—Òƒ†[ƒU[–¼"
+  description = "VMç®¡ç†è€…ãƒ¦ãƒ¼ã‚¶ãƒ¼å"
   default     = "azure-terraform-testuser"
 }
 
 variable "admin_ssh_public_key" {
-  description = "SSHŒöŠJŒ®ƒtƒ@ƒCƒ‹ƒpƒXi—á: C:\\Users\\<ƒ†[ƒU[–¼>\\.ssh\\id_rsa.pubj"
+  description = "SSHå…¬é–‹éµãƒ•ã‚¡ã‚¤ãƒ«ãƒ‘ã‚¹ï¼ˆä¾‹: C:\\Users\\<ãƒ¦ãƒ¼ã‚¶ãƒ¼å>\\.ssh\\id_rsa.pubï¼‰"
   default     = "~/.ssh/id_rsa.pub"
 }
 
 # ------------------------------
-# ƒlƒbƒgƒ[ƒNİ’è
+# ãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯è¨­å®š
 # ------------------------------
 variable "vnet_name" {
-  description = "‰¼‘zƒlƒbƒgƒ[ƒN–¼"
+  description = "ä»®æƒ³ãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯å"
   default     = "vnet-terraformtest"
 }
 
 variable "subnet_name" {
-  description = "ƒTƒuƒlƒbƒg–¼"
+  description = "ã‚µãƒ–ãƒãƒƒãƒˆå"
   default     = "terraform-subnet1"
 }
 
 variable "public_ip_name" {
-  description = "ƒpƒuƒŠƒbƒNIP–¼"
+  description = "ãƒ‘ãƒ–ãƒªãƒƒã‚¯IPå"
   default     = "pip-terraformtest"
 }
 
 variable "nic_name" {
-  description = "ƒlƒbƒgƒ[ƒNƒCƒ“ƒ^[ƒtƒF[ƒX–¼"
+  description = "ãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹å"
   default     = "nic-terraformtest"
 }

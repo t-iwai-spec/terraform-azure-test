@@ -1,4 +1,4 @@
 output "public_ip" {
-  description = "VM‚ÉŠ„‚è“–‚Ä‚ç‚ê‚½ƒpƒuƒŠƒbƒNIPƒAƒhƒŒƒXi©“®Š„‚è“–‚Äj"
+  description = "VMã«å‰²ã‚Šå½“ã¦ã‚‰ã‚ŒãŸãƒ‘ãƒ–ãƒªãƒƒã‚¯IPã‚¢ãƒ‰ãƒ¬ã‚¹ï¼ˆè‡ªå‹•å‰²ã‚Šå½“ã¦ï¼‰"
   value       = azurerm_public_ip.pip.ip_address
 }

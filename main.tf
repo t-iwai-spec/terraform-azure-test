@@ -4,7 +4,7 @@ provider "azurerm" {
 }
 
 # ------------------------------
-# ƒŠƒ\[ƒXƒOƒ‹[ƒv
+# ãƒªã‚½ãƒ¼ã‚¹ã‚°ãƒ«ãƒ¼ãƒ—
 # ------------------------------
 resource "azurerm_resource_group" "rg" {
   name     = var.resource_group
@@ -12,7 +12,7 @@ resource "azurerm_resource_group" "rg" {
 }
 
 # ------------------------------
-# ‰¼‘zƒlƒbƒgƒ[ƒN & ƒTƒuƒlƒbƒg
+# ä»®æƒ³ãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯ & ã‚µãƒ–ãƒãƒƒãƒˆ
 # ------------------------------
 resource "azurerm_virtual_network" "vnet" {
   name                = var.vnet_name
@@ -29,7 +29,7 @@ resource "azurerm_subnet" "subnet" {
 }
 
 # ------------------------------
-# ƒpƒuƒŠƒbƒNIP
+# ãƒ‘ãƒ–ãƒªãƒƒã‚¯IP
 # ------------------------------
 resource "azurerm_public_ip" "pip" {
   name                = var.public_ip_name
@@ -39,7 +39,7 @@ resource "azurerm_public_ip" "pip" {
 }
 
 # ------------------------------
-# ƒlƒbƒgƒ[ƒNƒCƒ“ƒ^[ƒtƒF[ƒX
+# ãƒãƒƒãƒˆãƒ¯ãƒ¼ã‚¯ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 # ------------------------------
 resource "azurerm_network_interface" "nic" {
   name                = var.nic_name
@@ -55,7 +55,7 @@ resource "azurerm_network_interface" "nic" {
 }
 
 # ------------------------------
-# Linux VM (SSHƒL[•K{, ƒpƒXƒ[ƒh–³Œø)
+# Linux VM (SSHã‚­ãƒ¼å¿…é ˆ, ãƒ‘ã‚¹ãƒ¯ãƒ¼ãƒ‰ç„¡åŠ¹)
 # ------------------------------
 resource "azurerm_linux_virtual_machine" "vm" {
   name                  = var.vm_name
